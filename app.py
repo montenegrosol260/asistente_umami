@@ -21,10 +21,10 @@ info_articulos = []
 
 for articulo in articulos:
     # Añadimos solo el texto del resumen a esta lista
-    resumenes.append(articulo['resumen'])
+    resumenes.append(articulo['abstract'])
     
     # Añadimos el texto formateado a esta lista
-    info_articulos.append(f"**Título:** {articulo['titulo']}\n**Resumen:** {articulo['resumen']}\n\n")
+    info_articulos.append(f"**Título:** {articulo['titulo']}\n**Resumen:** {articulo['abstract']}\n\n")
 
 print(f"--- [PASO 3] Se cargaron {len(resumenes)} resúmenes. ---")
 
